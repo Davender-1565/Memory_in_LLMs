@@ -1,0 +1,10 @@
+langchain
+langgraph
+langchain-nvidia-ai-endpoints
+dotenv
+aiosqlite
+ipykernel
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
+langchain-huggingface
+sentence-transformers
